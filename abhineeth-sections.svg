@@ -5,7 +5,7 @@
 <text class="fade" style="animation-delay:0.2s" x="64" y="82" font-size="24" font-weight="700" fill="#ef4444">about   $ git log --graph</text>
 <text class="fade" style="animation-delay:0.35s" x="70" y="115" font-size="22" font-weight="400" fill="#f9fafb">*  shipping CricSurge — live cricket hub, scores, rankings, fantasy</text>
 <text class="fade" style="animation-delay:0.47s" x="70" y="157" font-size="22" font-weight="400" fill="#f9fafb">*  trained LSTM on NASA SMAP + Curiosity rover telemetry</text>
-<text class="fade" style="animation-delay:0.59s" x="70" y="199" font-size="22" font-weight="400" fill="#f9fafb">*  Stickbean — one surprising idea, explained in 60 seconds, daily</text>
+<text class="fade" style="animation-delay:0.59s" x="70" y="199" font-size="22" font-weight="400" fill="#f9fafb">*  building AI products for students, learning in public</text>
 <text class="fade" style="animation-delay:0.71s" x="70" y="241" font-size="22" font-weight="400" fill="#f9fafb">*  MIT Bengaluru student, learning by building real things live</text>
 <g class="fade" style="animation-delay:0.8s"><rect x="40" y="320" width="540" height="250" rx="16" fill="#140b0c" stroke="#3a1518"/></g>
 <text class="fade" style="animation-delay:0.8s" x="64" y="362" font-size="24" font-weight="700" fill="#ef4444">stack   $ ls ~/stack</text>

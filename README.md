@@ -6,15 +6,14 @@
 
 # Hi, I'm Abhineeth Reddy 👋
 
-### Student builder from India — I ship live products, ML projects, and daily content
+### Student builder from India — I ship live products and ML projects
 
 [![CricSurge Live](https://img.shields.io/badge/🏏_CricSurge-LIVE-84cc16?style=for-the-badge)](https://cricsurge7.xo.je/)
-[![Stickbean on YouTube](https://img.shields.io/badge/▶_Stickbean-YouTube-red?style=for-the-badge)](https://youtube.com/@Stickbean7)
 [![Instagram](https://img.shields.io/badge/Instagram-@cricsurge__7-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/cricsurge_7/)
 
 </div>
 
-I'm a student at **MIT Bengaluru** who learns by building real things and putting them live — a cricket hub people can actually open, a machine-learning model trained on real NASA telemetry, and a daily stickman explainer channel.
+I'm a student at **MIT Bengaluru** who learns by building real things and putting them live — a cricket hub people can actually open, and a machine-learning model trained on real NASA telemetry.
 
 ⭐ **If a project helps you or you like the idea, a star helps other people find it.**
 
@@ -53,19 +52,16 @@ An LSTM per telemetry channel predicts the next value of real **NASA SMAP satell
 
 - **Web products** — live sites with real data, not just demos
 - **Machine learning** — honest baselines, real datasets, measured results
-- **Content** — [@Stickbean7](https://youtube.com/@Stickbean7): one surprising idea, explained in 60 seconds, every day
 
 ## 🌱 Currently
 
 - Improving CricSurge live scores, player pages, and the fantasy game
 - Building more ML projects with real public datasets
-- Posting daily Stickbean Shorts
 
 ## 📫 Find me
 
 - 🏏 Live site: [cricsurge7.xo.je](https://cricsurge7.xo.je/)
 - 📸 Instagram: [@cricsurge_7](https://www.instagram.com/cricsurge_7/)
-- ▶️ YouTube: [@Stickbean7](https://youtube.com/@Stickbean7)
 
 <div align="center">
 
