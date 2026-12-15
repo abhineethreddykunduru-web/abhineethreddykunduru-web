@@ -9,6 +9,7 @@
 ### Student builder from India — I ship live products and ML projects
 
 [![CricSurge Live](https://img.shields.io/badge/🏏_CricSurge-LIVE-84cc16?style=for-the-badge)](https://cricsurge7.xo.je/)
+[![CricSurge on YouTube](https://img.shields.io/badge/▶_CricSurge-YouTube-red?style=for-the-badge)](https://youtube.com/@cricsurge_7)
 [![Instagram](https://img.shields.io/badge/Instagram-@cricsurge__7-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/cricsurge_7/)
 
 </div>
@@ -62,6 +63,7 @@ An LSTM per telemetry channel predicts the next value of real **NASA SMAP satell
 
 - 🏏 Live site: [cricsurge7.xo.je](https://cricsurge7.xo.je/)
 - 📸 Instagram: [@cricsurge_7](https://www.instagram.com/cricsurge_7/)
+- ▶️ YouTube: [@cricsurge_7](https://youtube.com/@cricsurge_7)
 
 <div align="center">
 
