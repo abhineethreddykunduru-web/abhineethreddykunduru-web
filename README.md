@@ -2,6 +2,8 @@
 
 <img src="./abhineeth-squares.svg" alt="Abhineeth Reddy — GitHub profile made of squares" width="100%" />
 
+<img src="./abhineeth-sections.svg" alt="About, stack, stats and projects" width="100%" />
+
 # Hi, I'm Abhineeth Reddy 👋
 
 ### Student builder from India — I ship live products, ML projects, and daily content
